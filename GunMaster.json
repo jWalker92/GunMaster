@@ -1,0 +1,21 @@
+{
+  "direct": "{}",
+  "demotion": "{} got demoted by {}",
+  "illegalKit": "Don't change your weapon!",
+  "scoreboard": {
+    "header": "Gun Master",
+    "LVL": "LVL",
+    "Kills": "K",
+    "Deaths": "D"
+  },
+  "ui": {
+    "plCount": "{}",
+    "btns": {
+      "deploy": "Deploy",
+      "cancel": "Cancel"
+    },
+    "first": "1. LVL {}",
+    "second": "2. LVL {}",
+    "third": "3. LVL {}"
+  }
+}
